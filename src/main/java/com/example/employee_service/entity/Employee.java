@@ -1,4 +1,4 @@
-package com.example.employee_api.entity;
+package com.example.employee_service.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

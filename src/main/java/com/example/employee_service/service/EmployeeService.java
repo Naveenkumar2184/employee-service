@@ -1,7 +1,7 @@
-package com.example.employee_api.service;
+package com.example.employee_service.service;
 
-import com.example.employee_api.entity.Employee;
-import com.example.employee_api.repository.EmployeeRepository;
+import com.example.employee_service.entity.Employee;
+import com.example.employee_service.repository.EmployeeRepository;
 
 import org.springframework.stereotype.Service;
 

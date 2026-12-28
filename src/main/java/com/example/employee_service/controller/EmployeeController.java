@@ -1,8 +1,8 @@
 
-package com.example.employee_api.controller;
+package com.example.employee_service.controller;
 
-import com.example.employee_api.entity.Employee;
-import com.example.employee_api.service.EmployeeService;
+import com.example.employee_service.entity.Employee;
+import com.example.employee_service.service.EmployeeService;
 
 import org.springframework.web.bind.annotation.*;
 

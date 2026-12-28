@@ -1,6 +1,6 @@
-package com.example.employee_api.repository;
+package com.example.employee_service.repository;
 
-import com.example.employee_api.entity.Employee;
+import com.example.employee_service.entity.Employee;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface EmployeeRepository
